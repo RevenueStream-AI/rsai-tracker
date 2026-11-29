@@ -11705,5 +11705,18 @@
     "manual": false,
     "screenshots": [],
     "url": null
+  },
+  {
+    "id": 413,
+    "uid": 11,
+    "project": "RSAI Project",
+    "category": "Work",
+    "start": "2026-11-29T17:55:45.726Z",
+    "duration": 30,
+    "date": "2026-11-29",
+    "type": "tracked",
+    "manual": false,
+    "screenshots": [],
+    "url": null
   }
 ]

@@ -11287,50 +11287,7 @@
     "date": "2026-09-14",
     "type": "tracked",
     "manual": false,
-    "screenshots": [
-      {
-        "url": "/screenshots/uid_11/89_1789410831480.jpg",
-        "time": "2026-09-14T18:33:51.480Z",
-        "mouse": 102,
-        "keys": 0
-      },
-      {
-        "url": "/screenshots/uid_11/89_1789411731764.jpg",
-        "time": "2026-09-14T18:48:51.764Z",
-        "mouse": 120,
-        "keys": 0
-      },
-      {
-        "url": "/screenshots/uid_11/89_1789412631774.jpg",
-        "time": "2026-09-14T19:03:51.774Z",
-        "mouse": 69,
-        "keys": 0
-      },
-      {
-        "url": "/screenshots/uid_11/89_1789413531747.jpg",
-        "time": "2026-09-14T19:18:51.747Z",
-        "mouse": 1,
-        "keys": 0
-      },
-      {
-        "url": "/screenshots/uid_11/89_1789414410668.jpg",
-        "time": "2026-09-14T19:33:30.668Z",
-        "mouse": 445,
-        "keys": 0
-      },
-      {
-        "url": "/screenshots/uid_11/89_1789414431365.jpg",
-        "time": "2026-09-14T19:33:51.365Z",
-        "mouse": 191,
-        "keys": 0
-      },
-      {
-        "url": "/screenshots/uid_11/89_1789415331769.jpg",
-        "time": "2026-09-14T19:48:51.769Z",
-        "mouse": 134,
-        "keys": 0
-      }
-    ],
+    "screenshots": [],
     "url": null
   },
   {
@@ -11395,50 +11352,7 @@
     "date": "2026-09-21",
     "type": "tracked",
     "manual": false,
-    "screenshots": [
-      {
-        "url": "/screenshots/uid_11/134_1790006466352.jpg",
-        "time": "2026-09-21T16:01:06.352Z",
-        "mouse": 122,
-        "keys": 0
-      },
-      {
-        "url": "/screenshots/uid_11/134_1790007367174.jpg",
-        "time": "2026-09-21T16:16:07.174Z",
-        "mouse": 91,
-        "keys": 0
-      },
-      {
-        "url": "/screenshots/uid_11/134_1790008267171.jpg",
-        "time": "2026-09-21T16:31:07.171Z",
-        "mouse": 1,
-        "keys": 0
-      },
-      {
-        "url": "/screenshots/uid_11/134_1790009167146.jpg",
-        "time": "2026-09-21T16:46:07.146Z",
-        "mouse": 1,
-        "keys": 0
-      },
-      {
-        "url": "/screenshots/uid_11/134_1790010067135.jpg",
-        "time": "2026-09-21T17:01:07.135Z",
-        "mouse": 1,
-        "keys": 0
-      },
-      {
-        "url": "/screenshots/uid_11/134_1790010967068.jpg",
-        "time": "2026-09-21T17:16:07.068Z",
-        "mouse": 1,
-        "keys": 0
-      },
-      {
-        "url": "/screenshots/uid_11/134_1790011867107.jpg",
-        "time": "2026-09-21T17:31:07.107Z",
-        "mouse": 1,
-        "keys": 0
-      }
-    ],
+    "screenshots": [],
     "url": null
   },
   {
@@ -11906,14 +11820,7 @@
     "date": "2026-11-02",
     "type": "tracked",
     "manual": false,
-    "screenshots": [
-      {
-        "url": "/screenshots/uid_11/330_1793635189777.jpg",
-        "time": "2026-11-02T15:59:49.777Z",
-        "mouse": 400,
-        "keys": 2
-      }
-    ],
+    "screenshots": [],
     "url": null
   },
   {
@@ -12108,14 +12015,7 @@
     "date": "2026-11-19",
     "type": "tracked",
     "manual": false,
-    "screenshots": [
-      {
-        "url": "/screenshots/uid_11/390_1795126228291.jpg",
-        "time": "2026-11-19T22:10:28.291Z",
-        "mouse": 160,
-        "keys": 0
-      }
-    ],
+    "screenshots": [],
     "url": null
   },
   {
@@ -12232,14 +12132,7 @@
     "date": "2026-11-30",
     "type": "tracked",
     "manual": false,
-    "screenshots": [
-      {
-        "url": "/screenshots/uid_11/428_1796054439864.jpg",
-        "time": "2026-11-30T16:00:39.864Z",
-        "mouse": 80,
-        "keys": 0
-      }
-    ],
+    "screenshots": [],
     "url": null
   },
   {
@@ -12261,7 +12154,7 @@
     "project": "RSAI Project",
     "category": "Work",
     "start": "2026-12-01T15:13:43.372Z",
-    "duration": 15901,
+    "duration": 15905,
     "date": "2026-12-01",
     "type": "tracked",
     "manual": false,

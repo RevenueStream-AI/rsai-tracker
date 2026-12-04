@@ -12196,7 +12196,7 @@
     "project": "RSAI Project",
     "category": "Work",
     "start": "2026-12-04T15:56:42.313Z",
-    "duration": 6303,
+    "duration": 6333,
     "date": "2026-12-04",
     "type": "tracked",
     "manual": false,
@@ -12240,6 +12240,12 @@
       {
         "url": "/screenshots/uid_6/443_1796405206919.jpg",
         "time": "2026-12-04T17:26:46.919Z",
+        "mouse": 1,
+        "keys": 0
+      },
+      {
+        "url": "/screenshots/uid_6/443_1796406107817.jpg",
+        "time": "2026-12-04T17:41:47.817Z",
         "mouse": 1,
         "keys": 0
       }

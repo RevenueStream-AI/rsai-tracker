@@ -14214,5 +14214,25 @@
       }
     ],
     "url": null
+  },
+  {
+    "id": 500,
+    "uid": 6,
+    "project": "RSAI Project",
+    "category": "Work",
+    "start": "2026-12-20T16:01:41.382Z",
+    "duration": 30,
+    "date": "2026-12-20",
+    "type": "tracked",
+    "manual": false,
+    "screenshots": [
+      {
+        "url": "/screenshots/uid_6/500_1797782504508.jpg",
+        "time": "2026-12-20T16:01:44.508Z",
+        "mouse": 127,
+        "keys": 0
+      }
+    ],
+    "url": null
   }
 ]
